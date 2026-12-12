@@ -21,7 +21,7 @@ export default function Navbar() {
         {/* Brand Logo */}
         <Link to="/" className="flex items-center">
           <img
-            src="../../dist/images/logo.jpeg"
+            src="/images/logo.jpeg"
             alt="Sajjad Wraps"
             className="h-11 w-auto object-contain rounded-lg"
           />
