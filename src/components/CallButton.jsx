@@ -4,7 +4,7 @@ import { FiPhone } from "react-icons/fi";
 export default function CallButton() {
   return (
     <a
-      href="tel:+971553809056"
+      href="tel:+971562316340"
       aria-label="Call Sajjad Wraps"
       className="fixed bottom-24 right-6 z-50 group"
     >
