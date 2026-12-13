@@ -4,7 +4,7 @@ import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 
 export default function PreviousWorkSection() {
   const images = [
-    "/images/gallery-10.jpeg",
+    "/images/gallery-19.jpeg",
     "/images/gallery-11.jpeg",
     "/images/gallery-13.jpeg",
     "/images/gallery-14.jpeg",
