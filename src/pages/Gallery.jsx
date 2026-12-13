@@ -11,13 +11,13 @@ export default function Gallery() {
     "/images/gallery-3.jpeg",
     "/images/gallery-4.jpeg",
     "/images/gallery-5.jpeg",
-    "/images/gallery-6.jpeg",
+    "/images/gallery-12.jpeg",
     "/images/gallery-7.jpeg",
     "/images/gallery-8.jpeg",
-    "/images/gallery-9.jpeg",
+    "/images/gallery-18.jpeg",
     "/images/gallery-13.jpeg",
     "/images/gallery-11.jpeg",
-    "/images/gallery-16.jpeg",
+    // "/images/gallery-16.jpeg",
   ];
 
   useEffect(() => {
