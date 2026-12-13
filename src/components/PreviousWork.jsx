@@ -58,19 +58,8 @@ export default function PreviousWorkSection() {
                 className="w-full h-64 sm:h-72 object-cover transition-transform duration-700 ease-out group-hover:scale-110"
               />
 
-              {/* Hover Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#101D2B]/80 via-[#101D2B]/10 to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
-
-              {/* Hover Content */}
-              <div className="absolute bottom-0 left-0 right-0 p-5 flex items-center justify-between translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
-                <span className="text-sm font-semibold text-[#E8E5DF]">
-                  View Project
-                </span>
-
-                <span className="w-10 h-10 rounded-full bg-[#C77B4B] text-[#101D2B] flex items-center justify-center transition-transform duration-300 group-hover:rotate-45">
-                  <FiArrowUpRight className="text-xl" />
-                </span>
-              </div>
+              {/* Subtle Hover Overlay */}
+              <div className="absolute inset-0 bg-[#101D2B]/10 group-hover:bg-[#101D2B]/20 transition-colors duration-500" />
             </Link>
           ))}
         </div>

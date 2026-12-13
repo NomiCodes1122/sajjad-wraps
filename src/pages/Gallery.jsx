@@ -1,6 +1,4 @@
 
-import { FiArrowUpRight } from "react-icons/fi";
-
 export default function Gallery() {
   const images = [
     "/images/gallery-1.jpeg",
@@ -12,9 +10,9 @@ export default function Gallery() {
     "/images/gallery-7.jpeg",
     "/images/gallery-8.jpeg",
     "/images/gallery-9.jpeg",
-    "/images/gallery-10.jpeg",
+    "/images/gallery-13.jpeg",
     "/images/gallery-11.jpeg",
-    "/images/gallery-12.jpeg",
+    "/images/gallery-16.jpeg",
   ];
 
   return (
@@ -49,38 +47,16 @@ export default function Gallery() {
               <div className="h-64 sm:h-60 lg:h-64 overflow-hidden">
                 <img
                   src={src}
-                  alt={`Sajjad Wraps project ${index + 1}`}
+                  alt={`Sajjad Wraps interior project ${index + 1}`}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
               </div>
 
-              {/* IMAGE OVERLAY */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#101D2B]/70 via-transparent to-transparent opacity-40 group-hover:opacity-100 transition-opacity duration-300" />
-
-              {/* IMAGE NUMBER */}
-              <div className="absolute bottom-4 left-4 flex items-center gap-2 opacity-0 translate-y-3 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                <span className="text-sm font-medium text-white">
-                  Project {String(index + 1).padStart(2, "0")}
-                </span>
-              </div>
-
-              <div className="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-[#C77B4B] text-[#101D2B] flex items-center justify-center opacity-0 translate-y-3 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                <FiArrowUpRight size={18} />
-              </div>
+              {/* SUBTLE IMAGE OVERLAY */}
+              <div className="absolute inset-0 bg-[#101D2B]/10 group-hover:bg-[#101D2B]/20 transition-colors duration-300" />
             </div>
           ))}
-        </div>
-
-        {/* FOOTER NOTE */}
-        <div className="mt-12 pt-7 border-t border-[#20374A]/15 flex flex-col sm:flex-row justify-between gap-3">
-          <p className="text-sm text-[#20374A]">
-            Sajjad Wraps — Craftsmanship in every detail.
-          </p>
-
-          <p className="text-sm text-[#91A5AF]">
-            {images.length} Project Images
-          </p>
         </div>
 
       </div>

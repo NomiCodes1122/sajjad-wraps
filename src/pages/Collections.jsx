@@ -15,27 +15,27 @@ export default function Collections() {
       "/images/ceiling-gyp-4.jpg",
     ],
 
-"Wallpaper Installation": [
-  "/images/wallpaper-1.jpg",
-  "/images/wallpaper-2.jpg",
-  "/images/wallpaper-3.jpg",
-  "/images/wallpaper-4.png",
-  "/images/wallpaper-5.jpg",
-  "/images/wallpaper-6.jpg",
-  "/images/wallpaper-7.jpg",
-  "/images/wallpaper-8.jpg",
-],
+    "Wallpaper Installation": [
+      "/images/wallpaper-1.jpg",
+      "/images/wallpaper-2.jpg",
+      "/images/wallpaper-3.jpg",
+      "/images/wallpaper-4.png",
+      "/images/wallpaper-5.jpg",
+      "/images/wallpaper-6.jpg",
+      "/images/wallpaper-7.jpg",
+      "/images/wallpaper-8.jpg",
+    ],
 
-"Wall Wrapping": [
-  "/images/wall-wrap-1.jpg",
-  "/images/wall-wrap-2.jpg",
-  "/images/wall-wrap-3.jpg",
-  "/images/wall-wrap-4.jpg",
-  "/images/wall-wrap-5.jpg",
-  "/images/wall-wrap-6.jpg",
-  "/images/wall-wrap-7.jpg",
-  "/images/wall-wrap-8.jpg",
-],
+    "Wall Wrapping": [
+      "/images/wall-wrap-1.jpg",
+      "/images/wall-wrap-2.jpg",
+      "/images/wall-wrap-3.jpg",
+      "/images/wall-wrap-4.jpg",
+      "/images/wall-wrap-5.jpg",
+      "/images/wall-wrap-6.jpg",
+      "/images/wall-wrap-7.jpg",
+      "/images/wall-wrap-8.jpg",
+    ],
 
     Furniture: [
       "/images/ferniture-1.webp",
@@ -294,17 +294,8 @@ export default function Collections() {
                     />
                   </div>
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#101D2B]/65 via-transparent to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-300" />
-
-                  <div className="absolute bottom-0 left-0 right-0 p-4 flex items-end justify-between">
-                    <span className="text-sm font-medium text-white opacity-0 translate-y-3 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                      {activeCategory}
-                    </span>
-
-                    <span className="w-9 h-9 rounded-full bg-[#C77B4B] text-[#101D2B] flex items-center justify-center opacity-0 translate-y-3 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                      <FiArrowUpRight size={18} />
-                    </span>
-                  </div>
+                  {/* SUBTLE IMAGE OVERLAY */}
+                  <div className="absolute inset-0 bg-[#101D2B]/10 group-hover:bg-[#101D2B]/20 transition-colors duration-300 pointer-events-none" />
                 </div>
               ))}
             </div>
