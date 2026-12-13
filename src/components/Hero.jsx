@@ -12,7 +12,7 @@ import "swiper/css/effect-fade";
 const slides = [
   {
     id: 1,
-    image: "/images/hero2.jpg",
+    image: "/dist/images/hero2.jpg",
     eyebrow: "SAJJAD WRAPS",
     title: "Woodwork & Custom Interiors",
     subtitle:
@@ -20,7 +20,7 @@ const slides = [
   },
   {
     id: 2,
-    image: "/images/hero1.jpg",
+    image: "/dist/images/hero1.jpg",
     eyebrow: "WALLPAPER & WALL DESIGNS",
     title: "Transform Your Walls",
     subtitle:
@@ -28,7 +28,7 @@ const slides = [
   },
   {
     id: 3,
-    image: "/images/hero3.jpg",
+    image: "/dist/images/hero3.jpg",
     eyebrow: "MODERN WALL WRAPPING",
     title: "A Fresh Look for Every Space",
     subtitle:
