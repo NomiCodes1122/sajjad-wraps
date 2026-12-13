@@ -5,13 +5,13 @@ import { FiMessageSquare, FiArrowUpRight } from "react-icons/fi";
 const testimonials = [
   {
     id: 1,
-    name: "Sheikh Khalid Bin Muhammad",
+    name: "Sheikh Khalid",
     review:
       "Absolutely love the handcrafted products! The quality is amazing and the delivery was quick.",
   },
   {
     id: 2,
-    name: "Sheikh Yousaf Al Mazroi",
+    name: "Yousaf Al Mazroi",
     review:
       "Beautiful wooden pieces! They give such a warm and aesthetic vibe to my home.",
   },

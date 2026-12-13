@@ -1,7 +1,7 @@
 
 import { Link } from "react-router-dom";
 import { FiInstagram, FiArrowUpRight } from "react-icons/fi";
-import { SiFacebook, SiTiktok, SiYoutube } from "react-icons/si";
+import { SiTiktok, SiYoutube } from "react-icons/si";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -17,7 +17,7 @@ export default function Footer() {
         {/* Brand */}
         <div>
           <h3 className="text-2xl font-bold text-[#C77B4B] mb-4">
-            Sajjad Wraps
+            PrimeCraft
           </h3>
 
           <p className="leading-relaxed text-[#91A5AF] max-w-sm">
@@ -84,7 +84,7 @@ export default function Footer() {
               </a>
             </li>
 
-            {/* Phone Numbers */}
+            {/* Phone Number */}
             <li>
               <a href="tel:+971562316340" className={footerLinkClass}>
                 +971 56 231 6340
@@ -106,7 +106,7 @@ export default function Footer() {
 
             {/* Address */}
             <li className="pt-2 text-[#91A5AF] leading-relaxed">
-              Dera,<br />
+              Dera
               Dubai, UAE
             </li>
           </ul>
@@ -133,17 +133,15 @@ export default function Footer() {
               <SiTiktok size={19} />
             </a>
 
-             <a
+            <a
               href="https://youtube.com/@sajjadhussain-nm2ev?si=PC4xb4FIen3VXqBg"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="TikTok"
+              aria-label="YouTube"
               className="w-10 h-10 rounded-lg bg-[#20374A] flex items-center justify-center text-[#E8E5DF] hover:bg-[#C77B4B] hover:text-[#101D2B] hover:-translate-y-1 transition-all duration-300"
             >
               <SiYoutube size={19} />
             </a>
-
-            
           </div>
         </div>
       </div>
@@ -153,7 +151,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 sm:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#91A5AF]">
 
           <p>
-            © {currentYear} Sajjad Wraps. All rights reserved.
+            © {currentYear} PrimeCraft. All rights reserved.
           </p>
 
           <p className="text-[#C77B4B] tracking-wide">

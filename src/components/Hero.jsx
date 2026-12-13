@@ -13,7 +13,7 @@ const slides = [
   {
     id: 1,
     image: "/images/hero2.jpg",
-    eyebrow: "SAJJAD WRAPS",
+    eyebrow: "PRIMECRAFT",
     title: "Woodwork & Custom Interiors",
     subtitle:
       "Beautiful wooden interiors and bespoke furniture, crafted with precision and care.",

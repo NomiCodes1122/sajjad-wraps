@@ -48,8 +48,6 @@ export default function About() {
     },
   ];
 
- 
-
   return (
     <section className="bg-[#E8E5DF] text-[#101D2B]">
 
@@ -63,7 +61,7 @@ export default function About() {
               </span>
 
               <h1 className="mt-3 text-4xl sm:text-5xl font-semibold">
-                About Sajjad Wraps
+                About PrimeCraft
               </h1>
 
               <div className="mt-6 h-1 w-20 rounded-full bg-[#C77B4B]" />
@@ -75,7 +73,7 @@ export default function About() {
 
             <div className="space-y-5 text-[#20374A] leading-8 text-[15px] sm:text-base">
               <p>
-                Sajjad Wraps provides woodwork, custom furniture, wallpapers,
+                PrimeCraft provides woodwork, custom furniture, wallpapers,
                 wall wrapping, and interior finishing solutions. We bring
                 together practical design and careful craftsmanship to create
                 spaces that reflect our clients' needs.
@@ -108,7 +106,7 @@ export default function About() {
             <div className="relative overflow-hidden aspect-[4/5] max-h-[520px]">
               <img
                 src="/images/ceo.jpeg"
-                alt="CEO of Sajjad Wraps"
+                alt="CEO of PrimeCraft"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -129,7 +127,7 @@ export default function About() {
             <div className="mt-6 h-1 w-16 rounded-full bg-[#C77B4B]" />
 
             <p className="mt-7 text-[#91A5AF] leading-8">
-              At Sajjad Wraps, our goal is to create interiors that combine
+              At PrimeCraft, our goal is to create interiors that combine
               quality, functionality, and thoughtful design. We believe every
               space deserves careful planning and skilled execution.
             </p>
@@ -288,8 +286,6 @@ export default function About() {
           </div>
         </div>
       </div>
-
-     
 
     </section>
   );

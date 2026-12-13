@@ -1,12 +1,42 @@
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { FiShoppingBag, FiArrowUpRight } from "react-icons/fi";
 
 const ProductCard = ({ product }) => {
   const rating = Math.max(0, Math.min(5, Number(product.rating) || 0));
 
+  const [isVisible, setIsVisible] = useState(false);
+  const cardRef = useRef(null);
+
+  useEffect(() => {
+    const card = cardRef.current;
+
+    if (!card) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.unobserve(card);
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    observer.observe(card);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="group bg-white border border-[#D5D9D9] rounded-xl overflow-hidden shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-[#C77B4B]/60 hover:shadow-[0_18px_40px_rgba(16,29,43,0.12)]">
+    <div
+      ref={cardRef}
+      className={`group bg-white border border-[#D5D9D9] rounded-xl overflow-hidden shadow-sm transition-all duration-700 ease-out hover:-translate-y-2 hover:border-[#C77B4B]/60 hover:shadow-[0_18px_40px_rgba(16,29,43,0.12)] motion-reduce:transition-none ${
+        isVisible
+          ? "opacity-100 translate-y-0"
+          : "opacity-0 translate-y-10"
+      }`}
+    >
 
       {/* Product Image */}
       <div className="relative overflow-hidden bg-[#20374A]">
@@ -14,7 +44,7 @@ const ProductCard = ({ product }) => {
           src={product.image}
           alt={product.title}
           loading="lazy"
-          className="w-full h-52 object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+          className="w-full h-52 object-cover transition-transform duration-700 ease-out group-hover:scale-110 motion-reduce:transform-none"
         />
 
         <div className="absolute inset-0 bg-[#101D2B]/0 group-hover:bg-[#101D2B]/10 transition-colors duration-500" />
@@ -41,6 +71,7 @@ const ProductCard = ({ product }) => {
             {"★".repeat(Math.floor(rating))}
             {"☆".repeat(5 - Math.floor(rating))}
           </span>
+
           <span className="text-[#526574] ml-1">
             {rating.toFixed(1)} / 5
           </span>

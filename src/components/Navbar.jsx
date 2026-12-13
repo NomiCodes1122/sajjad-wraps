@@ -22,7 +22,7 @@ export default function Navbar() {
         <Link to="/" className="flex items-center">
           <img
             src="/images/logo.jpeg"
-            alt="Sajjad Wraps"
+            alt="PrimeCraft"
             className="h-11 w-auto object-contain rounded-lg"
           />
         </Link>

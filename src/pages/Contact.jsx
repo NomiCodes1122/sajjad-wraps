@@ -47,9 +47,7 @@ export default function Contact() {
             <div className="w-10 h-0.5 bg-[#C77B4B] mx-auto mb-5 group-hover:w-16 transition-all duration-300" />
 
             <p className="text-[#20374A] leading-relaxed">
-              Dera
-              <br />
-              Dubai, UAE
+              Dera Dubai, UAE
             </p>
           </div>
 

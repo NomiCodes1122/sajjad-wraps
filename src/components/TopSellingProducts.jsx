@@ -1,5 +1,5 @@
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { FiShoppingBag, FiArrowUpRight } from "react-icons/fi";
 
 const products = [
@@ -27,16 +27,48 @@ const products = [
 ];
 
 const TopSellingProducts = () => {
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.unobserve(section);
+        }
+      },
+      { threshold: 0.12 }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   const handleAddToCart = (product) => {
     alert(`Added "${product.name}" to cart!`);
   };
 
   return (
-    <section className="py-20 px-6 md:px-12 lg:px-20 bg-[#E8E5DF]">
+    <section
+      ref={sectionRef}
+      className="py-20 px-6 md:px-12 lg:px-20 bg-[#E8E5DF]"
+    >
       <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
-        <div className="text-center mb-14">
+        <div
+          className={`text-center mb-14 transition-all duration-700 ease-out motion-reduce:transition-none ${
+            isVisible
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-8"
+          }`}
+        >
           <p className="text-xs font-semibold tracking-[0.25em] uppercase text-[#C77B4B] mb-3">
             Customer Favourites
           </p>
@@ -53,10 +85,17 @@ const TopSellingProducts = () => {
 
         {/* Products Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {products.map((product) => (
+          {products.map((product, index) => (
             <div
               key={product.id}
-              className="group bg-white rounded-xl overflow-hidden border border-[#D5D9D9] shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_18px_40px_rgba(16,29,43,0.12)] hover:border-[#C77B4B]/60"
+              className={`group bg-white rounded-xl overflow-hidden border border-[#D5D9D9] shadow-sm transition-all duration-700 ease-out hover:-translate-y-2 hover:shadow-[0_18px_40px_rgba(16,29,43,0.12)] hover:border-[#C77B4B]/60 motion-reduce:transition-none ${
+                isVisible
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-12"
+              }`}
+              style={{
+                transitionDelay: isVisible ? `${index * 150}ms` : "0ms",
+              }}
             >
               {/* Product Image */}
               <div className="relative overflow-hidden bg-[#20374A]">
@@ -64,11 +103,14 @@ const TopSellingProducts = () => {
                   src={product.image}
                   alt={product.name}
                   loading="lazy"
-                  className="w-full h-64 object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+                  className="w-full h-64 object-cover transition-transform duration-700 ease-out group-hover:scale-110 motion-reduce:transform-none"
                 />
 
                 {/* Image Overlay */}
-                <div className="absolute inset-0 bg-[#101D2B]/0 group-hover:bg-[#101D2B]/10 transition-colors duration-500" />
+                <div className="absolute inset-0 bg-[#101D2B]/0 group-hover:bg-[#101D2B]/20 transition-colors duration-500" />
+
+                {/* Copper Hover Effect */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#C77B4B]/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                 {/* Image Corner Icon */}
                 <div className="absolute top-4 right-4 w-10 h-10 rounded-full bg-[#101D2B]/80 text-[#E8E5DF] flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">

@@ -1,5 +1,10 @@
 
+import { useEffect, useRef, useState } from "react";
+
 export default function Gallery() {
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef(null);
+
   const images = [
     "/images/gallery-1.jpeg",
     "/images/gallery-2.jpeg",
@@ -15,12 +20,41 @@ export default function Gallery() {
     "/images/gallery-16.jpeg",
   ];
 
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.unobserve(section);
+        }
+      },
+      { threshold: 0.08 }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="bg-[#E8E5DF] py-20 sm:py-24 px-5 sm:px-10">
+    <section
+      ref={sectionRef}
+      className="bg-[#E8E5DF] py-20 sm:py-24 px-5 sm:px-10"
+    >
       <div className="max-w-7xl mx-auto">
 
         {/* HEADING */}
-        <div className="mb-12 sm:mb-14">
+        <div
+          className={`mb-12 sm:mb-14 transition-all duration-700 ease-out motion-reduce:transition-none ${
+            isVisible
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-8"
+          }`}
+        >
           <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#C77B4B]">
             Our Portfolio
           </span>
@@ -37,24 +71,34 @@ export default function Gallery() {
           </p>
         </div>
 
-        {/* IMAGE GRID */}
+        {/* ANIMATED IMAGE GRID */}
         <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {images.map((src, index) => (
             <div
               key={src}
-              className="group relative overflow-hidden rounded-xl bg-[#101D2B] shadow-sm hover:shadow-xl transition-all duration-300"
+              className={`group relative overflow-hidden rounded-xl bg-[#101D2B] shadow-sm hover:shadow-xl transition-all duration-700 ease-out hover:-translate-y-1 motion-reduce:transition-none ${
+                isVisible
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-10"
+              }`}
+              style={{
+                transitionDelay: isVisible ? `${index * 100}ms` : "0ms",
+              }}
             >
               <div className="h-64 sm:h-60 lg:h-64 overflow-hidden">
                 <img
                   src={src}
-                  alt={`Sajjad Wraps interior project ${index + 1}`}
+                  alt={`PrimeCraft interior project ${index + 1}`}
                   loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 motion-reduce:transform-none"
                 />
               </div>
 
               {/* SUBTLE IMAGE OVERLAY */}
-              <div className="absolute inset-0 bg-[#101D2B]/10 group-hover:bg-[#101D2B]/20 transition-colors duration-300" />
+              <div className="absolute inset-0 bg-[#101D2B]/10 group-hover:bg-[#101D2B]/20 transition-colors duration-300 pointer-events-none" />
+
+              {/* COPPER HOVER EFFECT */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#C77B4B]/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
             </div>
           ))}
         </div>
