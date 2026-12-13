@@ -3,18 +3,18 @@ import { FiArrowUpRight } from "react-icons/fi";
 
 export default function Gallery() {
   const images = [
-    "/images/gallery-1 (15).jpeg",
-    "/images/gallery-1 (16).jpeg",
-    "/images/gallery-1 (17).jpeg",
-    "/images/gallery-1 (18).jpeg",
-    "/images/gallery-1 (19).jpeg",
-    "/images/gallery-1 (20).jpeg",
-    "/images/gallery-1 (21).jpeg",
-    "/images/gallery-1 (22).jpeg",
-    "/images/gallery-1 (23).jpeg",
-    "/images/gallery-1 (24).jpeg",
-    "/images/gallery-1 (10).jpeg",
-    "/images/gallery-1 (11).jpeg",
+    "/images/gallery-1.jpeg",
+    "/images/gallery-2.jpeg",
+    "/images/gallery-3.jpeg",
+    "/images/gallery-4.jpeg",
+    "/images/gallery-5.jpeg",
+    "/images/gallery-6.jpeg",
+    "/images/gallery-7.jpeg",
+    "/images/gallery-8.jpeg",
+    "/images/gallery-9.jpeg",
+    "/images/gallery-10.jpeg",
+    "/images/gallery-11.jpeg",
+    "/images/gallery-12.jpeg",
   ];
 
   return (
