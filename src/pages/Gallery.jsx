@@ -6,18 +6,18 @@ export default function Gallery() {
   const sectionRef = useRef(null);
 
   const images = [
-    "/images/gallery-1.jpeg",
-    "/images/gallery-2.jpeg",
+    "/images/wpc-panel-1.jpg",
+    "/images/wpc-flooring-1.jpg",
     "/images/gallery-3.jpeg",
-    "/images/gallery-4.jpeg",
-    "/images/gallery-5.jpeg",
-    "/images/gallery-12.jpeg",
-    "/images/gallery-7.jpeg",
+    "/images/carpenter-5.jpg",
+    "/images/wallpaper-1.jpg",
+    "/images/gallery-21.jpeg",
+    "/images/wall-cladding-1.jpg",
     "/images/gallery-8.jpeg",
     "/images/gallery-18.jpeg",
     "/images/gallery-13.jpeg",
     "/images/gallery-11.jpeg",
-    "/images/gallery-16.jpeg",
+    "/images/3d-1.jpg",
   ];
 
   useEffect(() => {
