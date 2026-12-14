@@ -99,7 +99,7 @@ export default function Collections() {
       "/images/custom-4.jpg",
       "/images/custom-5.jpg",
       "/images/custom-6.jpg",
-      "/images/custom-7.jpg",
+      "/images/wooden-cabnet-7.webp",
       "/images/custom-8.jpg",
     ],
 
