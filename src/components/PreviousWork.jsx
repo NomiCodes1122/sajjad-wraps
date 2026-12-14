@@ -8,15 +8,15 @@ export default function PreviousWorkSection() {
   const sectionRef = useRef(null);
 
   const images = [
-    "/images/recent-work.jpg",
-    "/images/recent-work1.jpg",
-    "/images/recent-work2.jpg",
+    "/images/wallpaper-1.jpg",
+    "/images/wall-cladding-1.jpg",
+    "/images/tv-unit-1.jpg",
     "/images/gallery-19.jpeg",
-    "/images/gallery-11.jpeg",
-    "/images/gallery-13.jpeg",
-    "/images/gallery-19.jpeg",
-    "/images/gallery-15.jpeg",
-    "/images/gallery-16.jpeg",
+    "/images/wall-wrap-4.jpg",
+    "/images/carpenter-5.jpg",
+    "/images/wpc-panel-1.jpg",
+    "/images/wpc-flooring-1.jpg",
+    "/images/tv-unit-4.jpg",
     
   ];
 

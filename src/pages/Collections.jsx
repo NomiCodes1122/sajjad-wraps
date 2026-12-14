@@ -5,14 +5,14 @@ import { FiArrowUpRight } from "react-icons/fi";
 export default function Collections() {
   const categoriesData = {
     All: [
-      "/images/ferniture-4.webp",
-      "/images/wooden-cabnet-3.webp",
+      "/images/wallpaper-1.jpg",
+      "/images/wall-cladding-1.jpg",
       "/images/kitchen-cab2.jpg",
-      "/images/ceiling-gyp-2.jpg",
+      "/images/carpenter-5.jpg",
       "/images/gallery-1.jpeg",
-      "/images/glass-part4.jpg",
+      "/images/tv-unit-1.jpg",
       "/images/kitchen-cab1.jpg",
-      "/images/custom-3.jpg",
+      "/images/wall-wrap-1.jpg",
     ],
 
     "Wallpaper Installation": [
@@ -71,10 +71,10 @@ export default function Collections() {
     ],
 
     "Wooden Cabinet": [
-      "/images/wooden-cabinet-1.jpeg",
+      "/images/wooden-cabinet-1.jpg",
       "/images/wooden-cabnet-2.webp",
       "/images/wooden-cabnet-3.webp",
-      "/images/wooden-cabnet-4.webp",
+      "/images/wooden-cabinet-1.jpg",
       "/images/wooden-cabnet-5.webp",
       "/images/wooden-cabnet-6.webp",
       "/images/wooden-cabnet-7.webp",
@@ -108,6 +108,10 @@ export default function Collections() {
       "/images/carpenter-2.jpg",
       "/images/carpenter-3.jpg",
       "/images/carpenter-4.jpg",
+      "/images/carpenter-5.jpg",
+      "/images/carpenter-6.jpg",
+      "/images/carpenter-7.jpg",
+      "/images/carpenter-8.jpg",
       
       
     ],
@@ -145,8 +149,8 @@ export default function Collections() {
   "/images/wpc-flooring-8.jpg"
 ],
     "WPC Panel": [
-      "/images/wall-cladding-1.jpg",
-      "/images/wall-cladding-2.jpg",
+      "/images/wpc-panel-1.jpg",
+      "/images/wpc-panel-2.jpg",
       "/images/wall-cladding-3.jpg",
       "/images/wall-cladding-4.jpg",
       "/images/wall-cladding-5.jpg",
