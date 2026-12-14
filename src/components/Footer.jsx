@@ -122,16 +122,7 @@ export default function Footer() {
             >
               <FiInstagram size={19} />
             </a>
-
-            <a
-              href="https://www.tiktok.com/@sajjadhussainrwana302?_r=1&_t=ZS-9C6zVnqbrfR"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="TikTok"
-              className="w-10 h-10 rounded-lg bg-[#20374A] flex items-center justify-center text-[#E8E5DF] hover:bg-[#C77B4B] hover:text-[#101D2B] hover:-translate-y-1 transition-all duration-300"
-            >
-              <SiTiktok size={19} />
-            </a>
+            
 
             <a
               href="https://youtube.com/@sajjadhussain-nm2ev?si=PC4xb4FIen3VXqBg"

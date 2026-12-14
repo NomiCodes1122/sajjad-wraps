@@ -121,15 +121,7 @@ export default function Contact() {
                 <FiInstagram />
               </a>
 
-              <a
-                href="https://www.tiktok.com/@sajjadhussainrwana302?_r=1&_t=ZS-9C6zVnqbrfR"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-11 h-11 rounded-full bg-[#101D2B] text-[#C77B4B] flex items-center justify-center text-xl hover:bg-[#C77B4B] hover:text-[#101D2B] hover:-translate-y-1 transition-all duration-300"
-                aria-label="TikTok"
-              >
-                <SiTiktok />
-              </a>
+             
 
                 <a
                 href="https://www.fb.com/l/6lp1kJRRR"

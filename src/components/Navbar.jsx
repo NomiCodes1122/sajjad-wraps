@@ -22,7 +22,7 @@ export default function Navbar() {
         {/* Brand Logo */}
         <Link to="/" className="flex items-center">
           <img
-            src="/images/logo.jpeg"
+            src="/images/logo.png"
             alt="PrimeCraft"
             className="h-11 w-auto object-contain rounded-lg"
           />
