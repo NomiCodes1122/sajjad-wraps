@@ -12,7 +12,7 @@ export default function PreviousWorkSection() {
     "/images/wall-cladding-1.jpg",
     "/images/tv-unit-1.jpg",
     "/images/gallery-19.jpeg",
-    "/images/wall-wrap-4.jpg",
+    "/images/wall-cladding-7.jpg",
     "/images/carpenter-5.jpg",
     "/images/wpc-panel-1.jpg",
     "/images/wpc-flooring-1.jpg",
