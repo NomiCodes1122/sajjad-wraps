@@ -9,7 +9,7 @@ export default function Collections() {
       "/images/wooden-cabnet-3.webp",
       "/images/kitchen-cab2.jpg",
       "/images/ceiling-gyp-2.jpg",
-      "/images/custom-7.jpg",
+      "/images/gallery-1.jpeg",
       "/images/glass-part4.jpg",
       "/images/kitchen-cab1.jpg",
       "/images/ceiling-gyp-4.jpg",
@@ -71,7 +71,7 @@ export default function Collections() {
     ],
 
     "Wooden Cabinet": [
-      "/images/wooden-cabnet-1.webp",
+      "/images/wooden-cabinet-1.jpeg",
       "/images/wooden-cabnet-2.webp",
       "/images/wooden-cabnet-3.webp",
       "/images/wooden-cabnet-4.webp",
@@ -114,7 +114,7 @@ export default function Collections() {
 
     "3D Pictures": [
       "/images/3d-1.jpg",
-      "/images/3d-2.jpg",
+      "/images/3d-2.jpeg",
       "/images/3d-3.jpg",
       "/images/3d-4.jpg",
       "/images/3d-5.jpg",

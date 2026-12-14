@@ -8,6 +8,7 @@ import Collections from "./pages/Collections";
 import About from "./pages/About";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
+import FAQ from "./pages/FAQ";
 
 import WhatsAppButton from "./components/WhatsAppButton";
 import CallButton from "./components/CallButton";
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/faq" element={<FAQ />} />
         </Routes>
       </main>
 

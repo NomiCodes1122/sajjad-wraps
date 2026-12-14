@@ -17,7 +17,7 @@ export default function Gallery() {
     "/images/gallery-18.jpeg",
     "/images/gallery-13.jpeg",
     "/images/gallery-11.jpeg",
-    // "/images/gallery-16.jpeg",
+    "/images/gallery-16.jpeg",
   ];
 
   useEffect(() => {

@@ -8,12 +8,16 @@ export default function PreviousWorkSection() {
   const sectionRef = useRef(null);
 
   const images = [
+    "/images/recent-work.jpg",
+    "/images/recent-work1.jpg",
+    "/images/recent-work2.jpg",
     "/images/gallery-19.jpeg",
     "/images/gallery-11.jpeg",
     "/images/gallery-13.jpeg",
     "/images/gallery-14.jpeg",
     "/images/gallery-15.jpeg",
     "/images/gallery-16.jpeg",
+    
   ];
 
   useEffect(() => {

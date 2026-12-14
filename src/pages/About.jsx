@@ -140,7 +140,7 @@ export default function About() {
 
             <div className="mt-9 border-t border-[#91A5AF]/20 pt-6">
               <h3 className="text-xl font-semibold text-[#E8E5DF]">
-                Sajjad Khan
+                Sajjad Hussain
               </h3>
               <p className="mt-1 text-sm tracking-wide text-[#C77B4B]">
                 Chief Executive Officer

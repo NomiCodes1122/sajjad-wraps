@@ -11,6 +11,7 @@ export default function Navbar() {
     { to: "/collections", label: "Collections" },
     { to: "/about", label: "About" },
     { to: "/gallery", label: "Gallery" },
+    { to: "/faq", label: "FAQ" },
     { to: "/contact", label: "Contact" },
   ];
 
@@ -48,9 +49,7 @@ export default function Navbar() {
 
                   <span
                     className={`absolute left-0 -bottom-1 h-[2px] bg-[#C77B4B] transition-all duration-300 ${
-                      isActive
-                        ? "w-full"
-                        : "w-0 group-hover:w-full"
+                      isActive ? "w-full" : "w-0 group-hover:w-full"
                     }`}
                   />
                 </span>
